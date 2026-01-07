@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+
+}
+
+#header {
+    background-image: url(../images/banner/banner1.png);
+    height: 100%;
+}
+
+.banner-content {
+    text-align: right;
+    padding: 216px 230px 166px 845px;
+}
+
+.banner-content h2 {
+    font-size: 65px;
+    font-weight: 700;
+    color: #151414;
+    margin-bottom: 24px;
+}
+
+.banner-content p {
+    line-height: 26px;
+    color: #444343;
+    margin-bottom: 32px;
+}
+
+.btn {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    padding: 20px 25px;
+    background-color: #F15B22;
+    border: none;
+    border-radius: 5px;
+}
+
+#failure {
+    padding-top: 130px;
+}
+
+.failure-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 87px;
+    align-items: center;
+    margin: 0 332px 130px 306px;
+}
+
+.failure-container .failure-content h3 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #151414;
+    margin-bottom: 24px;
+
+}
+
+.failure-container .failure-content p {
+    line-height: 26px;
+    color: #444343;
+    margin-bottom: 16px;
+}
+
+.failure-container .failure-content .ul li {
+    list-style: none;
+    color: #444343;
+    margin-bottom: 20px;
+}
+
+#myplan {
+    padding-bottom: 130px;
+    text-align: center;
+    
+}
+.plan-container{
+    max-width: 1140px;
+    width: 71%;
+    margin: 0 auto;
+
+}
+
+.my-plans h3 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #151414;
+    margin-bottom: 55px;
+}
+.medel-container{
+    display: flex;
+    gap: 86px;
+    margin-bottom: 130px;
+}
+.medel img {
+    width: 92px;
+    margin-bottom: 24px;
+
+}
+
+.medel h4 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #151414;
+    margin-bottom: 16px;
+}
+
+.medel p {
+    font-size: 25px;
+    font-weight: 500;
+    font-weight: bold;
+    color: #737272;
+}
+.myplan-image{
+    background-image: url(../images/watch.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 300px;
+    
+}
+.background-content{
+    text-align: left;
+    margin: 59px 64px;
+    width: 459px;
+    height: 182px;
+    padding: 59px;
+ 
+}
+.background-content h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: white; 
+    margin-bottom: 24px;
+}
+.btn-white{
+    font-size: 20px;
+    font-weight: 600;
+    color: #F15B22;
+    padding: 20px 25px;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: ;
+}
+#footer{
+    background-color: #151414;
+    color: white;
+    padding: 130px 230px;
+}
+.footer-container{
+    display: flex;
+    gap: 331px;
+}
+.footer-content h2{
+    font-size: 45px;
+    font-weight: bold;
+    color: #F8F8F8;
+    margin-bottom: 16px;
+}
+.footer-content p{
+    line-height: 26px;
+    margin-bottom: 24px;
+}
+.icons img{
+    margin-right: 17px;
+}
+.form h3{
+font-size: 25px;
+font-weight: 600;
+margin-bottom: 31px;
+}
+.form input[type="email"]{
+    width: 325px;
+    padding: 21px;
+    border-radius: 8px;
+    background-color: transparent;
+    border: 1px solid white;
+    margin-bottom: 16px;
+    
+    
+}
